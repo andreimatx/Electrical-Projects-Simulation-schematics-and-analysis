@@ -1,0 +1,5 @@
+5uF : 	935C4W5K-F -> 0.01 Ohm
+
+15uF :	EEUFC1H150 -> 0.0291 Ohm
+
+11uF :	FFB24H0116K-- 0.011 Ohm
